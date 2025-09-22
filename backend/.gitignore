@@ -1,0 +1,59 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+logs/
+*.log
+*.log.*
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Runtime data
+lib-cov/
+coverage/
+.nyc_output/
+.grunt
+bower_components/
+
+# Environment variables
+#.env
+#.env.local
+#.env.*.local
+
+# Build artifacts
+dist/
+build/
+.cache/
+.tmp/
+
+# Database dumps
+*.sql
+*.sqlite
+*.sqlite3
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test coverage
+coverage/
+.jest/
+
+# Misc
+*.tgz
